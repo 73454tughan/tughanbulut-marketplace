@@ -1,0 +1,13 @@
+name = "tughanbulut-market-73454"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+[[services]]
+binding = "PARTNER"
+service = "umid-market-72995"
+[vars]
+STORE = "Tughanbulut Marketplace"
+[[d1_databases]]
+binding = "DB"
+database_name = "tughanbulut-market-73454-db"
+database_id = "964d9015-9aa6-4361-a36e-445836ce1193"
